@@ -1,0 +1,5 @@
+-r month-01-python-ds.txt
+scikit-learn
+joblib
+fastapi
+uvicorn[standard]

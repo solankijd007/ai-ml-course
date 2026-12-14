@@ -1,0 +1,11 @@
+# Install phased requirements as you reach each month:
+#   Month 1 (Week 2+): pip install -r requirements/month-01-python-ds.txt
+#   Month 2:           pip install -r requirements/month-02-ml.txt
+#   Month 3:           pip install -r requirements/month-03-dl.txt
+#   Month 4:           pip install -r requirements/month-04-genai-rag.txt
+#   Month 5:           pip install -r requirements/month-05-agents-mcp.txt
+#   Month 6:           pip install -r requirements/month-06-production.txt
+
+# Core utility & formatting (optional for Month 1 Week 1)
+python-dotenv
+pytest

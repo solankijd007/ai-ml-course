@@ -1,0 +1,44 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Run Current Python File (.venv)",
+      "type": "shell",
+      "command": "${workspaceFolder}/.venv/bin/python",
+      "args": ["${file}"],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "presentation": {
+        "reveal": "always",
+        "panel": "shared"
+      }
+    },
+    {
+      "label": "Create New Course Day Folder",
+      "type": "shell",
+      "command": "${workspaceFolder}/.venv/bin/python",
+      "args": [
+        "${workspaceFolder}/scripts/new_day.py",
+        "${input:dayNumber}",
+        "${input:dayTopic}"
+      ],
+      "problemMatcher": []
+    }
+  ],
+  "inputs": [
+    {
+      "id": "dayNumber",
+      "type": "promptString",
+      "description": "Enter Day Number (1 to 180)",
+      "default": "2"
+    },
+    {
+      "id": "dayTopic",
+      "type": "promptString",
+      "description": "Enter Topic Title",
+      "default": "Python Conditions and Loops"
+    }
+  ]
+}

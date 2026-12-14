@@ -1,0 +1,9 @@
+-r month-04-genai-rag.txt
+langchain
+langgraph
+llama-index
+mcp
+langfuse
+ragas
+deepeval
+pytest

@@ -1,0 +1,12 @@
+-r month-01-python-ds.txt
+openai
+google-genai
+anthropic
+pydantic
+psycopg[binary]
+pgvector
+pypdf
+python-docx
+fastapi
+uvicorn[standard]
+python-dotenv

@@ -1,0 +1,5 @@
+-r month-02-ml.txt
+torch
+torchvision
+pillow
+transformers

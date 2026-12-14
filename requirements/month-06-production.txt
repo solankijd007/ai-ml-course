@@ -1,0 +1,7 @@
+-r month-05-agents-mcp.txt
+pyjwt
+passlib[bcrypt]
+python-multipart
+redis
+httpx
+mlflow

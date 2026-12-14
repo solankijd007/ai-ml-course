@@ -1,0 +1,57 @@
+# 📊 Learning Progress Tracker (0 / 24 Weeks Completed)
+
+Update `[ ]` to `[x]` as you finish each topic, weekly test, and monthly project.
+
+---
+
+## Month 1 — Python + Data Science Foundation (Days 01–30)
+- [ ] **Week 1:** Python fundamentals (variables, data types, conditions, loops, functions, exceptions)
+- [ ] **Week 2:** Intermediate Python (OOP, modules, venv, pip, JSON/CSV, lambda/map/filter, requests, async)
+- [ ] **Week 3:** Data handling (NumPy arrays, Pandas DataFrames, CSV/Excel, cleaning, grouping, stats)
+- [ ] **Week 4:** Data visualization + stats (Matplotlib, Seaborn, mean/median/mode, std dev, correlation)
+- [ ] **Month 1 Project:** Sales Data Analyzer (`01-python-data-science/project-sales-data-analyzer`)
+
+## Month 2 — Mathematics + Machine Learning (Days 31–60)
+- [ ] **Week 5:** Math for ML (Linear algebra basics, vectors/matrices, probability, derivatives, gradient descent)
+- [ ] **Week 6:** ML Intro (Supervised vs Unsupervised, classification/regression, train/test, overfitting/underfitting)
+- [ ] **Week 7:** 7 ML Algorithms (Linear/Logistic Reg, Decision Tree, Random Forest, KNN, K-Means, Naive Bayes)
+- [ ] **Week 8:** Model Evaluation (Train-test split, CV, Accuracy, Precision/Recall, F1, ROC-AUC, tuning)
+- [ ] **Month 2 Project:** Customer Churn Prediction + API (`02-machine-learning/project-customer-churn-prediction`)
+
+## Month 3 — Deep Learning + Neural Networks (Days 61–90)
+- [ ] **Week 9:** Neural Network Fundamentals (Neurons, weights/biases, activations, forward/backprop, loss, optimizers)
+- [ ] **Week 10:** PyTorch (Tensors, autograd, `nn.Module`, training loops, Dataset/DataLoader, save/load)
+- [ ] **Week 11:** Deep Learning Concepts (ANN, CNN, RNN, Transformers intro, Attention, Embeddings)
+- [ ] **Week 12:** Practical Deep Learning (Image classification, validation, CPU vs GPU, pretrained models)
+- [ ] **Month 3 Project:** Image Classification + FastAPI (`03-deep-learning/project-image-classification`)
+
+## Month 4 — Generative AI + LLM + RAG (Days 91–120)
+- [ ] **Week 13:** LLM Fundamentals (Tokens, context window, temperature, system/user prompts, structured outputs)
+- [ ] **Week 14:** LLM API Integration (OpenAI, Gemini, Claude APIs, streaming, tool calling, rate limits)
+- [ ] **Week 15:** Embeddings + Vector DB (Semantic search, cosine similarity, chunking, PostgreSQL + pgvector, Qdrant)
+- [ ] **Week 16:** RAG Pipeline (PDF/DOCX parsing, chunking, vector storage, retrieval, citations)
+- [ ] **Month 4 Project:** Company Knowledge Chatbot (`04-genai-llm-rag/project-company-knowledge-chatbot`)
+
+## Month 5 — AI Agents + MCP + Evaluation (Days 121–150)
+- [ ] **Week 17:** AI Agents (Agent vs Chatbot, tool calling, planning, memory, state, human approval)
+- [ ] **Week 18:** LangChain + LangGraph (Chains, retrievers, StateGraph, nodes/edges, checkpointing, HITL)
+- [ ] **Week 19:** MCP + Tool Integration (MCP Server, MCP Client, tools/resources, external APIs & DB tools)
+- [ ] **Week 20:** AI Evaluation + Guardrails (Hallucination detection, prompt injection, Langfuse, Ragas, DeepEval, pytest)
+- [ ] **Month 5 Project:** AI Business Assistant (`05-ai-agents-mcp/project-ai-business-assistant`)
+
+## Month 6 — Production AI + Portfolio (Days 151–180)
+- [ ] **Week 21:** FastAPI Advanced (Architecture, Pydantic, JWT auth, async APIs, background tasks, file uploads, pytest)
+- [ ] **Week 22:** Docker + CI/CD (Dockerfile, Docker Compose, env vars, logging, GitHub Actions)
+- [ ] **Week 23:** AWS + Deployment (EC2, S3, IAM, RDS, ECR, CloudWatch)
+- [ ] **Week 24:** Final SaaS Portfolio (Next.js + FastAPI + LangGraph + pgvector + Redis + AWS + Langfuse)
+- [ ] **Month 6 Project:** AI-Powered Business Management Assistant (`06-production-portfolio/project-ai-saas-business-assistant`)
+
+---
+
+## 📅 Daily & Weekly Score Log
+
+| Day / Week | Date | Topic | Exercises | Quiz / Test Score | Notes / Key Takeaway |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| Day 01 | 2026-12-14 | Python Basics, Variables, Types, Mini Project 01 | 0/5 | /8 | |
+| Day 02 | | Python Conditions and Loops | | | |
+| Week 01 Test | | Day 7 Revision & Assessment | | | |
