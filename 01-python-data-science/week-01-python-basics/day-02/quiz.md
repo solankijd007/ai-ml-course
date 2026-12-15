@@ -66,13 +66,13 @@ else:
 ---
 
 ### My Answers
-- Q1:
-- Q2:
-- Q3:
-- Q4:
-- Q5:
-- Q6:
-- Q7:
-- Q8:
+- Q1: C
+- Q2: B
+- Q3: C
+- Q4: D
+- Q5: C
+- Q6: B
+- Q7: B
+- Q8: A
 
-**Score:** ` / 8`
+**Score:** `8 / 8`
