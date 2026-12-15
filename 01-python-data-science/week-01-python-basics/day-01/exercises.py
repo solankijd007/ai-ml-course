@@ -14,6 +14,11 @@ Tip: Comment out earlier exercises while testing a specific one if using input()
 # Display all information using print().
 print("--- Exercise 1: Personal Information ---")
 # TODO: Write your code below
+print("Name: Jagdish Solanki")
+print("Age: 29")
+print("City: Una")
+print("Profession: Software Engineer")
+print("Is learning AI?: True")
 
 
 # Exercise 2: Calculator
@@ -21,6 +26,15 @@ print("--- Exercise 1: Personal Information ---")
 # Multiplication, and Division.
 print("\n--- Exercise 2: Calculator ---")
 # TODO: Write your code below
+num1 = float(input("Enter first number: "))
+num2 = float(input("Enter second number: "))
+print(f"Addition: {num1 + num2}")
+print(f"Subtraction: {num1 - num2}")
+print(f"Multiplication: {num1 * num2}")
+if num2 != 0:
+    print(f"Division: {num1 / num2}")
+else:
+    print("Division: Cannot divide by zero")
 
 
 # ==========================================
@@ -35,6 +49,13 @@ print("\n--- Exercise 2: Calculator ---")
 #   3. Total annual salary including bonus
 print("\n--- Exercise 3: Salary Calculator ---")
 # TODO: Write your code below
+montyly_salary = float(input("Enter monthly salary: "))
+annual_salary = montyly_salary * 12
+annual_bonus = annual_salary * 0.10
+total_annual_salary = annual_salary + annual_bonus
+print(f"Annual Salary: {annual_salary}")
+print(f"Annual Bonus (10%): {annual_bonus}")
+print(f"Total Annual Salary: {total_annual_salary}")
 
 
 # Exercise 4: Temperature Converter
@@ -42,6 +63,9 @@ print("\n--- Exercise 3: Salary Calculator ---")
 # Formula: F = (C * 9 / 5) + 32
 print("\n--- Exercise 4: Temperature Converter ---")
 # TODO: Write your code below
+celsius = float(input("Enter Celsius Temperature "))
+fehrenheit = (celsius * 9 / 5) + 32
+print(f"Fehrenheit Temperature : {fehrenheit}")
 
 
 # Exercise 5: Data Type Checker
@@ -50,3 +74,17 @@ print("\n--- Exercise 4: Temperature Converter ---")
 # Then convert age to int and salary to float and check types again.
 print("\n--- Exercise 5: Data Type Checker ---")
 # TODO: Write your code below
+name = input("Enter your name: ")
+age = input("Enter your age: ")
+salary = input("Enter your salary: ")
+
+print(f"Name: {name} (Type: {type(name)})")
+print(f"Age: {age} (Type: {type(age)})")
+print(f"Salary: {salary} (Type: {type(salary)})")
+
+# Convert age to int and salary to float
+age = int(age)
+salary = float(salary)
+
+print(f"Age (converted): {age} (Type: {type(age)})")
+print(f"Salary (converted): {salary} (Type: {type(salary)})")
