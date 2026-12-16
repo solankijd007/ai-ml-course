@@ -1,11 +1,11 @@
-# 📊 Learning Progress Tracker (0 / 24 Weeks Completed)
+# 📊 Learning Progress Tracker (1 / 24 Weeks Completed)
 
 Update `[ ]` to `[x]` as you finish each topic, weekly test, and monthly project.
 
 ---
 
 ## Month 1 — Python + Data Science Foundation (Days 01–30)
-- [ ] **Week 1:** Python fundamentals (variables, data types, conditions, loops, functions, exceptions)
+- [x] **Week 1:** Python fundamentals (variables, data types, conditions, loops, functions, exceptions)
 - [ ] **Week 2:** Intermediate Python (OOP, modules, venv, pip, JSON/CSV, lambda/map/filter, requests, async)
 - [ ] **Week 3:** Data handling (NumPy arrays, Pandas DataFrames, CSV/Excel, cleaning, grouping, stats)
 - [ ] **Week 4:** Data visualization + stats (Matplotlib, Seaborn, mean/median/mode, std dev, correlation)
@@ -57,5 +57,7 @@ Update `[ ]` to `[x]` as you finish each topic, weekly test, and monthly project
 | Day 03 | 2026-12-15 | Strings, Lists, and Tuples | 5/5 | 8/8 | Completed `practice.py`, `exercises.py`, Quiz 8/8 |
 | Day 04 | 2026-12-15 | Sets and Dictionaries | 5/5 | 8/8 | Completed `practice.py`, `exercises.py`, Quiz 8/8 |
 | Day 05 | 2026-12-15 | Functions and Arguments | 5/5 | 7/8 | Completed `practice.py`, `exercises.py`, Quiz 7/8 (note: `*args` is `tuple`) |
-| Day 06 | 2026-12-16 | List Comprehension, Exceptions, and File I/O | | | |
-| Week 01 Test | | Day 7 Revision & Assessment | | | |
+| Day 06 | 2026-12-16 | List Comprehension, Exceptions, and File I/O | 5/5 | 8/8 | Completed `practice.py`, `exercises.py`, `day06.py`, Quiz 8/8 |
+| Day 07 | 2026-12-16 | Week 1 Revision & Assessment (Days 01–06) | 3/3 | 15/15 | Week 1 complete! Passed 3/3 challenges & 15/15 Final Quiz |
+| Week 01 Test | 2026-12-16 | Day 7 Revision & Assessment | 3/3 | 15/15 | Week 1 Mastered |
+| Day 08 | 2026-12-16 | OOP: Classes, Objects, and Inheritance | | | |

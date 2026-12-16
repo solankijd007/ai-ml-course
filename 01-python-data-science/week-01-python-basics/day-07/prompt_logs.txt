@@ -1,0 +1,5 @@
+gpt-4o-mini,1200
+gemini-flash,800
+gpt-4o-mini,1500
+claude-sonnet,2000
+gemini-flash,invalid
