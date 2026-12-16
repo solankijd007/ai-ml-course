@@ -55,5 +55,7 @@ Update `[ ]` to `[x]` as you finish each topic, weekly test, and monthly project
 | Day 01 | 2026-12-14 | Python Basics, Variables, Types, Mini Project 01 | 5/5 | 8/8 | Completed `practice.py`, `exercises.py`, `day01.ipynb`, Quiz 8/8 |
 | Day 02 | 2026-12-15 | Python Conditions and Loops | 5/5 | 8/8 | Completed `if/elif/else`, `for/while`, `break/continue`, Quiz 8/8 |
 | Day 03 | 2026-12-15 | Strings, Lists, and Tuples | 5/5 | 8/8 | Completed `practice.py`, `exercises.py`, Quiz 8/8 |
-| Day 04 | 2026-12-15 | Sets and Dictionaries | | | |
+| Day 04 | 2026-12-15 | Sets and Dictionaries | 5/5 | 8/8 | Completed `practice.py`, `exercises.py`, Quiz 8/8 |
+| Day 05 | 2026-12-15 | Functions and Arguments | 5/5 | 7/8 | Completed `practice.py`, `exercises.py`, Quiz 7/8 (note: `*args` is `tuple`) |
+| Day 06 | 2026-12-16 | List Comprehension, Exceptions, and File I/O | | | |
 | Week 01 Test | | Day 7 Revision & Assessment | | | |

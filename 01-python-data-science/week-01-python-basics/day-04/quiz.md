@@ -66,4 +66,4 @@ Attempt all questions yourself first before checking answers.
 - Q7: C
 - Q8: A
 
-**Score:** ` / 8`
+**Score:** `8 / 8`
