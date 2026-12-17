@@ -60,4 +60,5 @@ Update `[ ]` to `[x]` as you finish each topic, weekly test, and monthly project
 | Day 06 | 2026-12-16 | List Comprehension, Exceptions, and File I/O | 5/5 | 8/8 | Completed `practice.py`, `exercises.py`, `day06.py`, Quiz 8/8 |
 | Day 07 | 2026-12-16 | Week 1 Revision & Assessment (Days 01–06) | 3/3 | 15/15 | Week 1 complete! Passed 3/3 challenges & 15/15 Final Quiz |
 | Week 01 Test | 2026-12-16 | Day 7 Revision & Assessment | 3/3 | 15/15 | Week 1 Mastered |
-| Day 08 | 2026-12-16 | OOP: Classes, Objects, and Inheritance | | | |
+| Day 08 | 2026-12-16 | OOP: Classes, Objects, and Inheritance | 5/5 | 8/8 | Completed `practice.py`, `exercises.py` (used `**kwargs` in `PromptTemplate`!), Quiz 8/8 |
+| Day 09 | 2026-12-17 | Modules, Packages, venv, and pip | | | |
