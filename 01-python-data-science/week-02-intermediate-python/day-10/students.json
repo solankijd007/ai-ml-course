@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Alice",
+    "maths": 85,
+    "science": 90
+  },
+  {
+    "name": "Bob",
+    "maths": 78,
+    "science": 82
+  },
+  {
+    "name": "Charlie",
+    "maths": 92,
+    "science": 88
+  },
+  {
+    "name": "Diana",
+    "maths": 80,
+    "science": 85
+  }
+]

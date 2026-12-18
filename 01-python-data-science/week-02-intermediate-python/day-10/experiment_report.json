@@ -1,0 +1,36 @@
+{
+  "total_experiments": 4,
+  "average_accuracy": 0.865,
+  "best_experiment": {
+    "exp_id": "exp_03",
+    "model": "XGBoost",
+    "accuracy": 0.91,
+    "latency_ms": 28
+  },
+  "experiments": [
+    {
+      "exp_id": "exp_01",
+      "model": "LogisticRegression",
+      "accuracy": 0.79,
+      "latency_ms": 12
+    },
+    {
+      "exp_id": "exp_02",
+      "model": "RandomForest",
+      "accuracy": 0.87,
+      "latency_ms": 34
+    },
+    {
+      "exp_id": "exp_03",
+      "model": "XGBoost",
+      "accuracy": 0.91,
+      "latency_ms": 28
+    },
+    {
+      "exp_id": "exp_04",
+      "model": "RandomForest",
+      "accuracy": 0.89,
+      "latency_ms": 31
+    }
+  ]
+}

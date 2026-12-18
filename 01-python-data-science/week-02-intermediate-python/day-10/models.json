@@ -1,0 +1,10 @@
+[
+  {
+    "model": "gpt-4o-mini",
+    "accuracy": 0.95
+  },
+  {
+    "model": "gpt-3.5-turbo",
+    "accuracy": 0.9
+  }
+]

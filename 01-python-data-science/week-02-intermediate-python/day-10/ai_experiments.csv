@@ -1,0 +1,5 @@
+exp_id,model,accuracy,latency_ms
+exp_01,LogisticRegression,0.79,12
+exp_02,RandomForest,0.87,34
+exp_03,XGBoost,0.91,28
+exp_04,RandomForest,0.89,31

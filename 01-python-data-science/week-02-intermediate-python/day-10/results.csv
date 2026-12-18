@@ -1,0 +1,4 @@
+model,accuracy
+gpt-4o-mini,0.95
+gpt-3.5-turbo,0.9
+gpt-neo,0.85

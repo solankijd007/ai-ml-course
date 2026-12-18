@@ -57,13 +57,13 @@ Attempt all questions yourself first before checking answers.
 ---
 
 ### My Answers
-- Q1:
-- Q2:
-- Q3:
-- Q4:
-- Q5:
-- Q6:
-- Q7:
-- Q8:
+- Q1: C
+- Q2: A
+- Q3: B
+- Q4: C
+- Q5: A (currect --> C)
+- Q6: A (currect --> C)
+- Q7: B
+- Q8: C
 
-**Score:** ` / 8`
+**Score:** `6 / 8`
