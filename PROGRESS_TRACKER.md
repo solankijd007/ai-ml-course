@@ -63,4 +63,6 @@ Update `[ ]` to `[x]` as you finish each topic, weekly test, and monthly project
 | Day 08 | 2026-12-16 | OOP: Classes, Objects, and Inheritance | 5/5 | 8/8 | Completed `practice.py`, `exercises.py` (used `**kwargs` in `PromptTemplate`!), Quiz 8/8 |
 | Day 09 | 2026-12-18 | Modules, Packages, venv, and pip | 5/5 | 7/8 | Created `math_utils.py` with `ValueError` guards, Quiz 7/8 (Q7: imported `__name__` is module name) |
 | Day 10 | 2026-12-18 | JSON and CSV Handling | 5/5 | 6/8 | Completed JSON/CSV exercises cleanly; Quiz 6/8 (remember `DictReader` -> `dict` & values are `str`) |
-| Day 11 | 2026-12-18 | Lambda, Map, Filter, and Sorted | | | |
+| Day 11 | 2026-12-18 | Lambda, Map, Filter, and Sorted | 5/5 | 7/8 | Completed `practice.py`, `exercises.py`, Quiz 7/8 (Q3: `filter` returns items, not booleans) |
+| Day 12 | 2026-12-18 | API Requests with `requests` (Weather/Currency App) | 4.5/5 | 7/8 | Live Weather/Currency APIs working! Quiz 7/8 (Q6: `raise_for_status()` raises HTTPError on 4xx/5xx) |
+| Day 13 | 2026-12-19 | Async/Await Basics (`asyncio`) | | | |

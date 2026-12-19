@@ -18,7 +18,7 @@ def main() -> None:
 
     # 1. Filter relevant chunks above threshold
     relevant = list(filter(lambda c: c["score"] >= min_similarity, retrieved_chunks))
-
+    
     # 2. Sort by similarity score (highest first)
     ranked = sorted(relevant, key=lambda c: c["score"], reverse=True)
 

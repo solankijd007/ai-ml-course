@@ -63,7 +63,7 @@ Attempt all questions yourself first before checking answers.
 - Q4: B
 - Q5: C
 - Q6: B
-- Q7: A
+- Q7: A (currect --> B)
 - Q8: B
 
 **Score:** `7 / 8`
