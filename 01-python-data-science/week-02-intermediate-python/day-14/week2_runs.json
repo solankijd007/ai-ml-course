@@ -1,0 +1,17 @@
+[
+  {
+    "model": "Model A",
+    "accuracy": 0.85,
+    "cost_usd": 100.0
+  },
+  {
+    "model": "Model B",
+    "accuracy": 0.92,
+    "cost_usd": 150.0
+  },
+  {
+    "model": "Model C",
+    "accuracy": 0.78,
+    "cost_usd": 80.0
+  }
+]

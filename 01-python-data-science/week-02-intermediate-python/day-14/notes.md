@@ -7,5 +7,5 @@
 - 
 
 ## Week 2 Assessment Score
-- Practical Challenges (`exercises.py`): ` / 3`
-- Final Quiz (`quiz.md`): ` / 15`
+- Practical Challenges (`exercises.py`): `3 / 3`
+- Final Quiz (`quiz.md`): `14 / 15`

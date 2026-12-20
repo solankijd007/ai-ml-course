@@ -1,4 +1,4 @@
-# 📊 Learning Progress Tracker (1 / 24 Weeks Completed)
+# 📊 Learning Progress Tracker (2 / 24 Weeks Completed)
 
 Update `[ ]` to `[x]` as you finish each topic, weekly test, and monthly project.
 
@@ -6,7 +6,7 @@ Update `[ ]` to `[x]` as you finish each topic, weekly test, and monthly project
 
 ## Month 1 — Python + Data Science Foundation (Days 01–30)
 - [x] **Week 1:** Python fundamentals (variables, data types, conditions, loops, functions, exceptions)
-- [ ] **Week 2:** Intermediate Python (OOP, modules, venv, pip, JSON/CSV, lambda/map/filter, requests, async)
+- [x] **Week 2:** Intermediate Python (OOP, modules, venv, pip, JSON/CSV, lambda/map/filter, requests, async)
 - [ ] **Week 3:** Data handling (NumPy arrays, Pandas DataFrames, CSV/Excel, cleaning, grouping, stats)
 - [ ] **Week 4:** Data visualization + stats (Matplotlib, Seaborn, mean/median/mode, std dev, correlation)
 - [ ] **Month 1 Project:** Sales Data Analyzer (`01-python-data-science/project-sales-data-analyzer`)
@@ -66,4 +66,6 @@ Update `[ ]` to `[x]` as you finish each topic, weekly test, and monthly project
 | Day 11 | 2026-12-18 | Lambda, Map, Filter, and Sorted | 5/5 | 7/8 | Completed `practice.py`, `exercises.py`, Quiz 7/8 (Q3: `filter` returns items, not booleans) |
 | Day 12 | 2026-12-18 | API Requests with `requests` (Weather/Currency App) | 4.5/5 | 7/8 | Live Weather/Currency APIs working! Quiz 7/8 (Q6: `raise_for_status()` raises HTTPError on 4xx/5xx) |
 | Day 13 | 2026-12-20 | Async/Await Basics (`asyncio`) | 5/5 | 8/8 | Completed `practice.py`, `exercises.py` (3.00x speedup!), Quiz 8/8 |
-| Day 14 | 2026-12-20 | Week 2 Revision & Assessment (Days 08–13) | | | |
+| Day 14 | 2026-12-20 | Week 2 Revision & Assessment (Days 08–13) | 3/3 | 14/15 | Week 2 complete! 3/3 Challenges & 14/15 Quiz (Q13: `await asyncio.sleep`) |
+| Week 02 Test | 2026-12-20 | Day 14 Revision & Assessment | 3/3 | 14/15 | Week 2 Mastered |
+| Day 15 | 2026-12-20 | NumPy Arrays and Vectorized Operations | | | |
