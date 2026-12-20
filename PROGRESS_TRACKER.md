@@ -65,4 +65,5 @@ Update `[ ]` to `[x]` as you finish each topic, weekly test, and monthly project
 | Day 10 | 2026-12-18 | JSON and CSV Handling | 5/5 | 6/8 | Completed JSON/CSV exercises cleanly; Quiz 6/8 (remember `DictReader` -> `dict` & values are `str`) |
 | Day 11 | 2026-12-18 | Lambda, Map, Filter, and Sorted | 5/5 | 7/8 | Completed `practice.py`, `exercises.py`, Quiz 7/8 (Q3: `filter` returns items, not booleans) |
 | Day 12 | 2026-12-18 | API Requests with `requests` (Weather/Currency App) | 4.5/5 | 7/8 | Live Weather/Currency APIs working! Quiz 7/8 (Q6: `raise_for_status()` raises HTTPError on 4xx/5xx) |
-| Day 13 | 2026-12-19 | Async/Await Basics (`asyncio`) | | | |
+| Day 13 | 2026-12-20 | Async/Await Basics (`asyncio`) | 5/5 | 8/8 | Completed `practice.py`, `exercises.py` (3.00x speedup!), Quiz 8/8 |
+| Day 14 | 2026-12-20 | Week 2 Revision & Assessment (Days 08–13) | | | |
