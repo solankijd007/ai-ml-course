@@ -68,4 +68,5 @@ Update `[ ]` to `[x]` as you finish each topic, weekly test, and monthly project
 | Day 13 | 2026-12-20 | Async/Await Basics (`asyncio`) | 5/5 | 8/8 | Completed `practice.py`, `exercises.py` (3.00x speedup!), Quiz 8/8 |
 | Day 14 | 2026-12-20 | Week 2 Revision & Assessment (Days 08–13) | 3/3 | 14/15 | Week 2 complete! 3/3 Challenges & 14/15 Quiz (Q13: `await asyncio.sleep`) |
 | Week 02 Test | 2026-12-20 | Day 14 Revision & Assessment | 3/3 | 14/15 | Week 2 Mastered |
-| Day 15 | 2026-12-20 | NumPy Arrays and Vectorized Operations | | | |
+| Day 15 | 2026-12-20 | NumPy Arrays and Vectorized Operations | 5/5 | 8/8 | Completed `practice.py`, `exercises.py` (Min-Max scaling & Cosine Sim), Quiz 8/8 |
+| Day 16 | 2026-12-21 | Pandas Series, DataFrames, CSV and Excel | | | |
