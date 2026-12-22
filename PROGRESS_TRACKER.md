@@ -70,4 +70,5 @@ Update `[ ]` to `[x]` as you finish each topic, weekly test, and monthly project
 | Week 02 Test | 2026-12-20 | Day 14 Revision & Assessment | 3/3 | 14/15 | Week 2 Mastered |
 | Day 15 | 2026-12-20 | NumPy Arrays and Vectorized Operations | 5/5 | 8/8 | Completed `practice.py`, `exercises.py` (Min-Max scaling & Cosine Sim), Quiz 8/8 |
 | Day 16 | 2026-12-21 | Pandas Series, DataFrames, CSV and Excel | 5/5 | 8/8 | Completed `practice.py`, `exercises.py` (CSV + Excel), Quiz 8/8 |
-| Day 17 | 2026-12-22 | Data Cleaning and Missing Values | | | |
+| Day 17 | 2026-12-22 | Data Cleaning and Missing Values | 5/5 | 8/8 | Completed `practice.py`, `exercises.py` (NaN, `coerce`, dedup), Quiz 8/8 |
+| Day 18 | 2026-12-22 | Pandas Filtering, GroupBy, Sorting and Merging | | | |

@@ -1,0 +1,6 @@
+order_id,city,amount,order_date
+O1,Ahmedabad,1500.0,2026-12-01
+O2,Mumbai,2200.0,2026-12-02
+O3,Unknown,1800.0,2026-12-03
+O4,Surat,1800.0,
+O5,Delhi,1800.0,2026-12-05
