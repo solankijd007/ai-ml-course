@@ -1,0 +1,5 @@
+tool,category,stars_k,is_popular
+ChatGPT,Language Model,100,True
+Claude,Language Model,80,True
+Gemini,Language Model,60,True
+Bard,Language Model,40,False

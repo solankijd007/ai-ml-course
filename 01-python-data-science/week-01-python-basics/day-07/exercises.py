@@ -21,7 +21,7 @@ from pathlib import Path
 #   mine = {"Python", "SQL", "TypeScript", "React", "Docker"}
 print("--- Challenge 1: AI Job Readiness Checker ---")
 # TODO: Write your code below
-def evaluate_candidate(required_skills: set[str], my_skills: set[str]) -> dict[str, any]:
+def evaluate_candidate(required_skills: set[str], my_skills: set[str]) -> dict[str, any]: # type: ignore
     matched = required_skills.intersection(my_skills)
     missing = required_skills.difference(my_skills)
     match_pct = (len(matched) / len(required_skills)) * 100 if required_skills else 0
