@@ -12,5 +12,6 @@
     "**/.pytest_cache": true,
     "**/.ipynb_checkpoints": true
   },
-  "jupyter.askForKernelRestart": false
+  "jupyter.askForKernelRestart": false,
+  "python.analysis.autoImportCompletions": true
 }

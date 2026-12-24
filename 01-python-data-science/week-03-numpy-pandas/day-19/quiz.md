@@ -57,13 +57,12 @@ Attempt all questions yourself first before checking answers.
 ---
 
 ### My Answers
-- Q1:
-- Q2:
-- Q3:
-- Q4:
-- Q5:
-- Q6:
-- Q7:
-- Q8:
-
-**Score:** ` / 8`
+- Q1: B
+- Q2: B
+- Q3: B
+- Q4: A
+- Q5: C
+- Q6: C
+- Q7: A
+- Q8: C
+**Score:** `8 / 8`

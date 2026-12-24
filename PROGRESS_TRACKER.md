@@ -72,4 +72,5 @@ Update `[ ]` to `[x]` as you finish each topic, weekly test, and monthly project
 | Day 16 | 2026-12-21 | Pandas Series, DataFrames, CSV and Excel | 5/5 | 8/8 | Completed `practice.py`, `exercises.py` (CSV + Excel), Quiz 8/8 |
 | Day 17 | 2026-12-22 | Data Cleaning and Missing Values | 5/5 | 8/8 | Completed `practice.py`, `exercises.py` (NaN, `coerce`, dedup), Quiz 8/8 |
 | Day 18 | 2026-12-22 | Pandas Filtering, GroupBy, Sorting and Merging | 5/5 | 8/8 | Completed `practice.py`, `exercises.py` (Merge + GroupBy + Apply), Quiz 8/8 |
-| Day 19 | 2026-12-22 | Basic Statistics and Exploratory Data Analysis (EDA) | | | |
+| Day 19 | 2026-12-23 | Basic Statistics and Exploratory Data Analysis (EDA) | 5/5 | 8/8 | Completed `practice.py`, `exercises.py` (IQR & Pivot), Quiz 8/8 |
+| Day 20 | 2026-12-23 | Date/Time Series and Feature Encoding | | | |
